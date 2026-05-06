@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "agentmark-docs": {
+      "type": "http",
+      "url": "https://docs.agentmark.co/mcp"
+    },
+    "agentmark-traces": {
+      "command": "npx",
+      "args": [
+        "@agentmark-ai/mcp-server"
+      ],
+      "env": {
+        "AGENTMARK_URL": "http://localhost:9418"
+      }
+    }
+  }
+}
